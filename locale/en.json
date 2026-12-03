@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qianwen skins",
+    "description": "Seven 千问大小姐 desktop-app skins ported to the DSH Web GUI: declarative --dsw-* token themes plus a wallpaper, scrim and mascot layer. Click the mascot or the ✦ chip to cycle skins.",
+    "detail": "docs/DETAIL.md"
+  }
+}
